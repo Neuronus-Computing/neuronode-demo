@@ -199,8 +199,8 @@ neuronode/
 
 ## Related projects
 
-- **[NeuroSPN](https://github.com/<!-- TODO org -->/neurospn)** — the private network that NeuroNode supplies
-- **[Neuronus Computing](https://github.com/<!-- TODO org -->)** — the full ecosystem
+- **[NeuroSPN](https://github.com/Neuronus-Computing/neurospn-demo)** — the private network that NeuroNode supplies
+- **[Neuronus Computing](neuronus.net)** — the full ecosystem
 
 ## Security
 
