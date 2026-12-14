@@ -8,7 +8,7 @@
 `Flutter` · `Windows / Linux` · `Status: public UI demo` · `License: Apache 2.0`
 
 > [!WARNING]
-> **NeuroNode is not a tool for hiding online.** It is a tool for earning money by sharing your connection. If you want to browse privately, you need **[NeuroSPN](https://github.com/<!-- TODO org -->/neurospn)**.
+> **NeuroNode is not a tool for hiding online.** It is a tool for earning money by sharing your connection. If you want to browse privately, you need **[NeuroSPN](https://github.com/Neuronus-Computing/neurospn-demo)**.
 
 > [!IMPORTANT]
 > **This repository is a public UI snapshot.** Node sign-up, status and earnings come from local JSON files. There is no live API, no `.env` and no real network connection — the connect button only changes what you see on screen.
