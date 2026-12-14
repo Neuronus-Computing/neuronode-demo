@@ -1,5 +1,7 @@
 # NeuroNode — earn from your unused internet connection
-<img width="1525" height="760" alt="NeuroNode" src="https://github.com/user-attachments/assets/0871a03c-609a-4202-a5a2-8ca8e968bfdc" />
+<img width="1525" height="760" alt="NeuroNode (1)" src="https://github.com/user-attachments/assets/7929502e-6084-4050-ad98-aa40afbf3a31" />
+
+
 
 **Desktop app for sharing your internet connection with the Neuronus network and getting paid for it.**
 
@@ -128,29 +130,9 @@ Traffic is measured **per node, not per user**. Your earnings show how much pass
 
 Sketch of the main screen in this demo:
 
-```text
-┌──────────────────────────────────────────────────┐
-│  NeuroNode                                    ⚙  │
-├──────────────────────────────────────────────────┤
-│                                                  │
-│   ●  Sharing          Mode: Exit                 │
-│                                                  │
-│   ┌────────────────┐  ┌────────────────┐         │
-│   │  Today         │  │  This month    │         │
-│   │  1.8 GB        │  │  42.6 GB       │         │
-│   │  $1.80         │  │  $42.60        │         │
-│   └────────────────┘  └────────────────┘         │
-│                                                  │
-│   Uptime this month   ████████████░░  96%  +10%  │
-│                                                  │
-│   Limit    [ 100 GB / month        ▾ ]           │
-│                                                  │
-│   ┌──────────────┐   ┌──────────────────────┐    │
-│   │    Pause     │   │   Withdraw $46.86    │    │
-│   └──────────────┘   └──────────────────────┘    │
-│                                                  │
-└──────────────────────────────────────────────────┘
-```
+<img width="1525" height="760" alt="NeuroNode 3" src="https://github.com/user-attachments/assets/8d27c6f9-1d46-4ca7-9f31-3c878de6b30e" />
+<img width="1525" height="760" alt="NeuroNode 1" src="https://github.com/user-attachments/assets/1cfd2733-5a67-4702-a176-b2b0b6417a24" />
+
 
 How the demo is wired:
 
