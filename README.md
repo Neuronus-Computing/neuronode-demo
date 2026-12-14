@@ -131,7 +131,6 @@ Traffic is measured **per node, not per user**. Your earnings show how much pass
 Sketch of the main screen in this demo:
 
 <img width="1525" height="760" alt="NeuroNode 3" src="https://github.com/user-attachments/assets/8d27c6f9-1d46-4ca7-9f31-3c878de6b30e" />
-<img width="1525" height="760" alt="NeuroNode 1" src="https://github.com/user-attachments/assets/1cfd2733-5a67-4702-a176-b2b0b6417a24" />
 
 
 How the demo is wired:
@@ -148,6 +147,7 @@ flowchart LR
 ---
 
 ## This repository
+<img width="1525" height="760" alt="NeuroNode 1" src="https://github.com/user-attachments/assets/1cfd2733-5a67-4702-a176-b2b0b6417a24" />
 
 **Included:** the desktop UI (home screen, status and connect controls), state management, a stubbed service layer, and JSON fixtures that simulate sign-up and node status.
 
@@ -173,6 +173,7 @@ flutter build windows --release
 ```
 
 ## Architecture
+<img width="1525" height="760" alt="NeuroNode 2" src="https://github.com/user-attachments/assets/c426dfd8-9550-45a7-9e48-2ddf93fbeec4" />
 
 | Layer | Path | What it does |
 |---|---|---|
