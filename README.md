@@ -200,7 +200,7 @@ neuronode/
 ## Related projects
 
 - **[NeuroSPN](https://github.com/Neuronus-Computing/neurospn-demo)** — the private network that NeuroNode supplies
-- **Neuronus Computing (neuronus.net)** — the full ecosystem
+- **neuronus.net** — the full ecosystem
 
 ## Security
 
